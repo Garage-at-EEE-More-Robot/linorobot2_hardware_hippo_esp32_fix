@@ -1,3 +1,19 @@
+# linorobot2_hardware_hippo_esp32_fix
+
+## Overview
+This repository contains the firmware and hardware support layer for the More-Tea mobile base, including ESP32/Teensy PlatformIO builds, calibration routines, and sensor/motor test projects.
+
+## Repository Structure
+- `firmware/` – main firmware project (`platformio.ini`, `src`, `lib`)
+- `calibration/` – motor/encoder calibration firmware
+- `test_motors/` – motor behavior tests
+- `test_sensors/` – sensor validation tests
+- `config/` – robot-specific compile-time configuration headers
+- `docs/` – additional documentation
+
+## Additional Documentation
+The original detailed hardware/firmware guide remains below this section.
+
 ## Installation
 
 Depend on your use case, for esp32, the robot can run micro ros wifi transport without a robot computer (eg Pi 4) on it. All the software will be installed on your desktop computer. In other case, all software mentioned in this guide should be installed on the robot computer.
